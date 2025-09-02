@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShadowMC Events</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <h1>🔥 ShadowMC Events 🔥</h1>
+  <p>Only you can add or delete events!</p>
+  <button id="show-login-btn">Login</button>
+</header>
+
+<main class="container">
+  <section id="login-section" style="display:none">
+    <input type="password" id="admin-pass" placeholder="Enter password">
+    <button id="login-btn">Login</button>
+  </section>
+
+  <section id="add-event" style="display:none">
+    <h2>Add Event</h2>
+    <input id="event-name" placeholder="Event Name">
+    <input id="event-date" type="date">
+    <textarea id="event-desc" placeholder="Description"></textarea>
+    <button id="add-event-btn">Add Event</button>
+  </section>
+
+  <section id="events-list">
+    <h2>Upcoming Events</h2>
+    <div id="events-container"></div>
+  </section>
+</main>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
